@@ -1,0 +1,22 @@
+Satellite Orbit Report - built during Space Career Week 2026, GNSS Academy
+
+Workshop snapshot: native CelesTrak GP JSON retrieved 2026-11-10T16:30:32Z
+Window: 2026-11-10 00:00:00 UTC to 2026-11-11 00:00:00 UTC, 5 s step, 17281 points per satellite
+Model: two-body Kepler from SGP4 mean elements over a spherical Earth (no J2, drag or third bodies); positions are approximate and degrade with time from each epoch.
+
+ORBIT SUMMARY
+Name                      NORAD Period [h] Perigee [km]  Apogee [km]         e  i [deg]   v min   v max
+---------------------------------------------------------------------------------------------------------
+PULSAR-0                  64541      1.578        500.0        505.6 0.0004075   97.484   7.608   7.614
+GSAT0225 (GALILEO 29)     59598     14.078      23217.4      23226.8 0.0001590   55.219   3.669   3.670
+SES-5                     38652     23.935      35778.1      35794.2 0.0001910    0.051   3.074   3.075
+QZS-2 (MICHIBIKI-2)       42738     23.940      32649.6      38934.8 0.0745209   39.250   2.853   3.313
+Speeds in km/s over the 24 h window.
+
+PARSED ELEMENTS (epoch values)
+Name                      NORAD  Epoch (UTC)            a [km]         e        i     RAAN     argp       M0
+-------------------------------------------------------------------------------------------------------------
+PULSAR-0                  64541  2026-11-10 04:10:34    6881.0 0.0004075  97.4838  67.6279  54.1589 306.0025
+GSAT0225 (GALILEO 29)     59598  2026-11-09 08:30:06   29600.3 0.0001590  55.2189  97.0227 171.2097 226.8931
+SES-5                     38652  2026-11-10 04:02:09   42164.3 0.0001910   0.0509  32.2008 188.0056 254.6756
+QZS-2 (MICHIBIKI-2)       42738  2026-10-17 15:21:52   42170.4 0.0745209  39.2498 241.3539 270.8929 243.8231
