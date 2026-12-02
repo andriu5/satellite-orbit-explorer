@@ -4,7 +4,7 @@ From public orbital data to ground tracks, speed profiles and Google Earth: four
 
 Built for **Challenge 3 of Space Career Week 2026 (GNSS Academy)**, then extended with an observer on the ground: azimuth, elevation and passes seen from Chile, checked against SGP4.
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andriu5/satellite-orbit-explorer/blob/main/notebooks/challenge-3_Andres_Alvear.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1eS8dOXTkP6BUwUYap-CUI44beqfEbM_l?usp=sharing)
 
 **[Project page](https://andriu5.github.io/aalvearcportfolio.github.io/case-soe.html) · [Interactive 3D viewer](https://andriu5.github.io/aalvearcportfolio.github.io/orbits-3d.html)**
 
@@ -65,14 +65,14 @@ Open the KML files in Google Earth (desktop or web):
 
 ## Run it
 
-The notebook runs on Google Colab with the badge above, or locally:
+The notebook is written for Google Colab (badge above). It needs the workshop inputs, `orbit_workshop_inputs.zip`, whose world map coastline is course material and is not included here. To run it locally with Jupyter, change its two Colab paths first:
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook notebooks/challenge-3_Andres_Alvear.ipynb
+jupyter notebook notebooks/Satellite_Orbit_Explorer.ipynb
 ```
 
-The world map coastline (`data/world_map.txt`) comes with the workshop inputs and is not included here; put it in `data/` before running the map stages. The extras are notebook cells: paste them after the last stage of the notebook, as each file's header explains.
+The [notebook notes](notebooks/README.md) explain each stage, the inputs, the outputs and the checks to expect. The extras are notebook cells: paste them after the last stage, as each file's header explains.
 
 ## Honest limitations
 
